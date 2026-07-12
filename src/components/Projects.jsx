@@ -211,7 +211,7 @@ const Projects = () => {
       description: 'An interactive handwritten digit drawing canvas connected to a convolutional neural network built with PyTorch, achieving 98.6% inference accuracy.',
       tech: ['PyTorch', 'CNN', 'FastAPI', 'HTML5 Canvas', 'React.js'],
       github: 'https://github.com/riyanshigaur8-ai',
-      demo: 'https://github.com/riyanshigaur8-ai',
+      demo: null,
       featured: true
     },
     {
@@ -231,7 +231,7 @@ const Projects = () => {
       description: 'A BERT-powered sentiment dashboard evaluating text input in real-time, mapping polarity weights onto interactive react charts.',
       tech: ['Python', 'HuggingFace', 'Transformers', 'FastAPI', 'React.js'],
       github: 'https://github.com/riyanshigaur8-ai',
-      demo: 'https://github.com/riyanshigaur8-ai',
+      demo: null,
       featured: false
     },
     {
@@ -439,7 +439,7 @@ const Projects = () => {
                         <span>Source Code</span>
                       </a>
                       
-                      {project.demo ? (
+                      {project.demo && (
                         <a
                           href={project.demo}
                           target="_blank"
@@ -449,8 +449,6 @@ const Projects = () => {
                           <span>Live Demo</span>
                           <FaExternalLinkAlt className="text-[10px]" />
                         </a>
-                      ) : (
-                        <span className="text-[10px] font-mono text-gray-600 italic">Static Module</span>
                       )}
                     </div>
                   </div>
