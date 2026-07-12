@@ -19,7 +19,7 @@ const Contact = () => {
     });
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     if (!formData.name || !formData.email || !formData.message) {
       setStatus('error');
@@ -28,11 +28,34 @@ const Contact = () => {
 
     setStatus('sending');
 
-    // Simulate technical secure connection and transmission
-    setTimeout(() => {
-      setStatus('success');
-      setFormData({ name: '', email: '', subject: '', message: '' });
-    }, 1500);
+    // Riyanshi can replace this placeholder endpoint ID with her own Formspree Form ID
+    const FORMSPREE_ENDPOINT = 'https://formspree.io/f/mqaebror';
+
+    try {
+      const response = await fetch(FORMSPREE_ENDPOINT, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify({
+          name: formData.name,
+          email: formData.email,
+          subject: formData.subject,
+          message: formData.message
+        })
+      });
+
+      if (response.ok) {
+        setStatus('success');
+        setFormData({ name: '', email: '', subject: '', message: '' });
+      } else {
+        setStatus('api_error');
+      }
+    } catch (err) {
+      console.error(err);
+      setStatus('network_error');
+    }
   };
 
   return (
@@ -191,10 +214,7 @@ const Contact = () => {
 
               {/* Form header */}
               <div className="flex items-center justify-between mb-6 pb-4 border-b border-gray-900">
-                <span className="font-mono text-xs text-gray-500">// SECURE TRANSLINK CHANNEL</span>
-                <span className="text-[9px] font-mono text-cyan-400 bg-cyan-950/20 px-2.5 py-1 rounded border border-cyan-500/20 font-semibold">
-                  AES-256 ENCRYPTED
-                </span>
+                <span className="font-mono text-xs text-gray-500">// TRANSLINK CHANNEL</span>
               </div>
 
               {/* Form fields */}
@@ -263,6 +283,20 @@ const Contact = () => {
                   <div className="flex items-center space-x-2 text-red-400 text-xs font-mono p-3 bg-red-950/20 border border-red-500/20 rounded-lg">
                     <FaExclamationTriangle className="flex-shrink-0" />
                     <span>Incomplete payload. Please satisfy required fields.</span>
+                  </div>
+                )}
+
+                {status === 'api_error' && (
+                  <div className="flex items-center space-x-2 text-red-400 text-xs font-mono p-3 bg-red-950/20 border border-red-500/20 rounded-lg">
+                    <FaExclamationTriangle className="flex-shrink-0" />
+                    <span>Transmission failed. Formspree API returned an error. Please verify Formspree ID or email me directly.</span>
+                  </div>
+                )}
+
+                {status === 'network_error' && (
+                  <div className="flex items-center space-x-2 text-red-400 text-xs font-mono p-3 bg-red-950/20 border border-red-500/20 rounded-lg">
+                    <FaExclamationTriangle className="flex-shrink-0" />
+                    <span>Network connection failure. Please check your internet connection and try again.</span>
                   </div>
                 )}
 

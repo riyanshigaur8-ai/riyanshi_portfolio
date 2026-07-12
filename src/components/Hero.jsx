@@ -295,9 +295,8 @@ const Hero = () => {
             </a>
 
             <a
-              href="file:///C:/Users/Riyanshi%20Gaur/Downloads/Riyanshi_Gaur_resume%20(1).pdf"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/resume.pdf"
+              download="Riyanshi_Gaur_Resume.pdf"
               id="hero-cta-resume"
               className="flex items-center justify-center space-x-2 border border-purple-500/40 hover:border-purple-400 bg-purple-950/15 hover:bg-purple-900/20 text-purple-300 hover:text-white font-semibold px-8 py-3.5 rounded-lg transition-all duration-300 transform hover:-translate-y-0.5"
             >
