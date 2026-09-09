@@ -125,41 +125,85 @@ const ProjectScreenshot = ({ id, title, category }) => {
     </div>
   );
 }
-  if (id === 'deloitte-tableau') {
-    return (
-      <div className="relative w-full h-48 overflow-hidden bg-slate-950 border-b border-gray-800/80 flex flex-col p-4 font-mono text-[9px] text-gray-400">
-        <div className="flex justify-between items-center pb-2 border-b border-slate-900 mb-2">
-          <span className="text-cyan-300 font-bold">&gt; factory_telemetry_clustering.twbx</span>
-          <span className="text-cyan-400 font-semibold px-2 py-0.5 bg-cyan-950/40 rounded border border-cyan-500/30">
-            DELOITTE BI
+  if (id === 'volunteer-registration-system') {
+  return (
+    <div className="relative w-full h-48 overflow-hidden bg-slate-950 border-b border-gray-800/80 flex flex-col p-4 font-mono text-[9px] text-gray-400">
+
+      {/* Header */}
+      <div className="flex justify-between items-center pb-2 border-b border-slate-900 mb-2">
+        <span className="text-cyan-300 font-bold">
+          &gt; volunteer_registration_system
+        </span>
+
+        <span className="text-cyan-400 font-semibold px-2 py-0.5 bg-cyan-950/40 rounded border border-cyan-500/30">
+          VOLUNTEER PORTAL
+        </span>
+      </div>
+
+      {/* Registration System Overview */}
+      <div className="space-y-2 flex-grow justify-center flex flex-col">
+
+        <div>
+          <div className="flex justify-between text-[8px] mb-0.5">
+            <span className="text-slate-300">
+              Volunteer Registration
+            </span>
+            <span className="text-emerald-400 font-bold">
+              ACTIVE
+            </span>
+          </div>
+
+          <div className="h-1.5 w-full bg-slate-900 rounded-full overflow-hidden border border-slate-800">
+            <div
+              className="h-full bg-gradient-to-r from-cyan-500 to-emerald-400"
+              style={{ width: '94%' }}
+            ></div>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-3 text-slate-500 border-b border-slate-900 pb-1 text-[8px]">
+          <span>MODULE</span>
+          <span>STATUS</span>
+          <span>ACCESS</span>
+        </div>
+
+        <div className="grid grid-cols-3 text-slate-300 text-[8px]">
+          <span className="text-cyan-400 font-bold">
+            Registration
+          </span>
+          <span className="text-emerald-400">
+            READY
+          </span>
+          <span className="text-purple-300">
+            PUBLIC
           </span>
         </div>
-        {/* Mock multi-view Tableau breakdown */}
-        <div className="space-y-1.5 flex-grow justify-center flex flex-col">
-          <div className="grid grid-cols-3 text-slate-500 border-b border-slate-900 pb-1 text-[8px]">
-            <span>MACHINE ID</span>
-            <span>FAILURE CLUSTER</span>
-            <span>RECOMMENDATION</span>
-          </div>
-          <div className="grid grid-cols-3 text-slate-300 text-[8px]">
-            <span className="text-pink-400 font-bold">Turbine-04 (High)</span>
-            <span className="text-purple-300">Shift-B Overheat</span>
-            <span className="text-green-400">Cooling Overhaul</span>
-          </div>
-          <div className="grid grid-cols-3 text-slate-300 text-[8px]">
-            <span className="text-pink-400 font-bold">Compressor-12</span>
-            <span className="text-purple-300">Vibration Spike</span>
-            <span className="text-yellow-400">Bearing Lube</span>
-          </div>
-        </div>
-        <div className="mt-2 text-[8px] text-slate-500 flex justify-between border-t border-slate-900 pt-1.5">
-          <span>MULTI-VIEW TABLEAU DASHBOARD</span>
-          <span className="text-cyan-400">3 PRIORITY ACTIONS</span>
-        </div>
-      </div>
-    );
-  }
 
+        <div className="grid grid-cols-3 text-slate-300 text-[8px]">
+          <span className="text-cyan-400 font-bold">
+            Volunteer Data
+          </span>
+          <span className="text-emerald-400">
+            MANAGED
+          </span>
+          <span className="text-purple-300">
+            ADMIN
+          </span>
+        </div>
+
+      </div>
+
+      {/* Footer */}
+      <div className="mt-2 text-[8px] text-slate-500 flex justify-between border-t border-slate-900 pt-1.5">
+        <span>REGISTRATION • MANAGEMENT • ADMINISTRATION</span>
+        <span className="text-cyan-400">
+          SYSTEM ONLINE
+        </span>
+      </div>
+
+    </div>
+  );
+}
   if (id === 'she-can-foundation') {
     return (
       <div className="relative w-full h-48 overflow-hidden bg-slate-950 border-b border-gray-800/80 flex flex-col p-4 font-mono text-[9px] text-gray-400 justify-between">
@@ -244,15 +288,22 @@ const Projects = () => {
   featured: true
 },
     {
-      id: 'deloitte-tableau',
-      title: 'Industrial Machine Failure Telemetry BI',
-      category: 'ml',
-      description: 'Multi-view Tableau analytics dashboard developed for Deloitte engagement. Evaluated industrial machine breakdown patterns across factory sites, surfacing top 3 high-risk units and shift-based failure clusters from telemetry.',
-      tech: ['Tableau', 'Data Analytics', 'Sensor Telemetry', 'Failure Clustering', 'BI Strategy'],
-      github: 'https://github.com/riyanshigaur8-ai',
-      demo: null,
-      featured: false
-    },
+  id: 'volunteer-registration-system',
+
+  title: 'VolunteerHub — Volunteer Registration System',
+
+  category: 'web',
+
+  description: 'A web-based volunteer registration system designed to streamline volunteer onboarding and collect participant information through a simple and organized registration interface.',
+
+  tech: ['HTML', 'CSS', 'JavaScript', 'Web Development', 'Form Handling'],
+
+  github: 'https://github.com/riyanshigaur8-ai/volunteer-registration-system',
+
+  demo: 'https://volunteer-registration-system-cyan.vercel.app/',
+
+  featured: false
+},
     {
       id: 'she-can-foundation',
       title: 'She Can Foundation Portal',
