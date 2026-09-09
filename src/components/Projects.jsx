@@ -48,44 +48,83 @@ const ProjectScreenshot = ({ id, title, category }) => {
     );
   }
 
-  if (id === 'tata-delinquency') {
-    return (
-      <div className="relative w-full h-48 overflow-hidden bg-slate-950 border-b border-gray-800/80 flex flex-col p-4 font-mono text-[9px] text-gray-400">
-        <div className="flex justify-between items-center pb-2 border-b border-slate-900 mb-2">
-          <span className="text-purple-400 font-bold">&gt; delinquency_risk_classifier.py</span>
-          <span className="text-purple-400 font-semibold px-2 py-0.5 bg-purple-950/40 rounded border border-purple-500/30">
-            TATA GROUP
+  if (id === 'forgemind-ai') {
+  return (
+    <div className="relative w-full h-48 overflow-hidden bg-slate-950 border-b border-gray-800/80 flex flex-col p-4 font-mono text-[9px] text-gray-400">
+
+      {/* Header */}
+      <div className="flex justify-between items-center pb-2 border-b border-slate-900 mb-2">
+        <span className="text-purple-400 font-bold">
+          &gt; forgemind_orchestrator.py
+        </span>
+
+        <span className="text-cyan-400 font-semibold px-2 py-0.5 bg-cyan-950/40 rounded border border-cyan-500/30">
+          GOOGLE ADK + GEMINI
+        </span>
+      </div>
+
+      {/* Agent Network */}
+      <div className="space-y-1.5 flex-grow justify-center flex flex-col">
+
+        <div className="flex justify-between items-center">
+          <span className="text-slate-300">SkillLens</span>
+          <span className="text-emerald-400 font-bold">
+            SKILL ANALYSIS
           </span>
         </div>
-        {/* Classification Probabilities & Metrics */}
-        <div className="space-y-2 flex-grow justify-center flex flex-col">
-          <div>
-            <div className="flex justify-between text-[8px] mb-0.5">
-              <span className="text-slate-300">Precision / F1 Score</span>
-              <span className="text-cyan-400 font-bold">92.4% Optimal</span>
-            </div>
-            <div className="h-1.5 w-full bg-slate-900 rounded-full overflow-hidden border border-slate-800">
-              <div className="h-full bg-gradient-to-r from-purple-500 to-cyan-400" style={{ width: '92%' }}></div>
-            </div>
-          </div>
-          <div>
-            <div className="flex justify-between text-[8px] mb-0.5">
-              <span className="text-slate-300">Default Risk Sensitivity (Recall)</span>
-              <span className="text-purple-400 font-bold">89.8%</span>
-            </div>
-            <div className="h-1.5 w-full bg-slate-900 rounded-full overflow-hidden border border-slate-800">
-              <div className="h-full bg-gradient-to-r from-pink-500 to-purple-500" style={{ width: '90%' }}></div>
-            </div>
-          </div>
+
+        <div className="flex justify-between items-center">
+          <span className="text-slate-300">ProjectScout</span>
+          <span className="text-cyan-400 font-bold">
+            PROJECT RECOMMENDATION
+          </span>
         </div>
-        <div className="mt-2 text-[8px] text-slate-500 flex justify-between border-t border-slate-900 pt-1.5">
-          <span>ALGORITHM: LOGISTIC REGRESSION</span>
-          <span className="text-emerald-400">STAKEHOLDER REPORT READY</span>
+
+        <div className="flex justify-between items-center">
+          <span className="text-slate-300">SprintPlanner</span>
+          <span className="text-purple-400 font-bold">
+            ROADMAP GENERATION
+          </span>
+        </div>
+
+        <div className="flex justify-between items-center">
+          <span className="text-slate-300">PortfolioForge</span>
+          <span className="text-pink-400 font-bold">
+            ATS / PORTFOLIO REVIEW
+          </span>
+        </div>
+
+        {/* Agent orchestration indicator */}
+        <div className="mt-1.5">
+          <div className="flex justify-between text-[8px] mb-0.5">
+            <span className="text-slate-300">
+              Multi-Agent Orchestration
+            </span>
+            <span className="text-emerald-400 font-bold">
+              4 / 4 ACTIVE
+            </span>
+          </div>
+
+          <div className="h-1.5 w-full bg-slate-900 rounded-full overflow-hidden border border-slate-800">
+            <div
+              className="h-full bg-gradient-to-r from-purple-500 via-cyan-400 to-emerald-400"
+              style={{ width: '100%' }}
+            />
+          </div>
         </div>
       </div>
-    );
-  }
 
+      {/* Footer */}
+      <div className="mt-2 text-[8px] text-slate-500 flex justify-between border-t border-slate-900 pt-1.5">
+        <span>STACK: FASTAPI • REACT • GEMINI • SQLITE</span>
+        <span className="text-emerald-400">
+          SYSTEM OPERATIONAL
+        </span>
+      </div>
+
+    </div>
+  );
+}
   if (id === 'deloitte-tableau') {
     return (
       <div className="relative w-full h-48 overflow-hidden bg-slate-950 border-b border-gray-800/80 flex flex-col p-4 font-mono text-[9px] text-gray-400">
@@ -168,24 +207,42 @@ const Projects = () => {
   const curatedProjects = [
     {
       id: 'airbnb-predictor',
-      title: 'NYC Airbnb Price Predictor & Dashboard',
+      title: 'Airbnb AI Price Prediction Model & Dashboard',
       category: 'ml',
       description: 'End-to-end full-stack ML application. Trained a Scikit-learn price prediction model on 48,000+ real NYC listings with 6 engineered features. Features a 4-panel Plotly dashboard with live scatter map, 10+ Flask routes with user auth, and SQLite history.',
       tech: ['Python', 'Scikit-learn', 'Flask', 'Plotly', 'SQLite', 'Pandas', 'Bootstrap'],
-      github: 'https://github.com/riyanshigaur8-ai',
+      github: 'https://github.com/riyanshigaur8-ai/Airbnb-ai-price-prediction',
       demo: null,
       featured: true
     },
     {
-      id: 'tata-delinquency',
-      title: 'Financial Customer Delinquency Classifier',
-      category: 'ml',
-      description: 'Logistic regression classifier developed in a virtual consulting engagement with Tata Group. Predicted customer delinquency risk on structured financial data with thorough EDA, precision/recall optimization, and executive risk delivery.',
-      tech: ['Python', 'Scikit-learn', 'Logistic Regression', 'Pandas', 'EDA', 'Risk Metrics'],
-      github: 'https://github.com/riyanshigaur8-ai',
-      demo: null,
-      featured: true
-    },
+  id: 'forgemind-ai',
+
+  title: 'ForgeMind AI — Multi-Agent Career Operating System',
+
+  category: 'ai',
+
+  description: 'AI-powered career operating system built with a multi-agent architecture. ForgeMind uses specialized AI agents to analyze skills, recommend projects, generate personalized learning sprints, and improve resumes and portfolios through an intelligent career workflow.',
+
+  tech: [
+    'Python',
+    'Google ADK',
+    'Gemini 2.5 Flash',
+    'FastAPI',
+    'React',
+    'Vite',
+    'SQLAlchemy',
+    'SQLite',
+    'JWT Authentication',
+    'Multi-Agent AI'
+  ],
+
+  github: 'https://github.com/riyanshigaur8-ai/ForgeMind-AI',
+
+  demo: 'https://forgemind-ai-two.vercel.app',
+
+  featured: true
+},
     {
       id: 'deloitte-tableau',
       title: 'Industrial Machine Failure Telemetry BI',
