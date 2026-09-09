@@ -97,7 +97,7 @@ const Contact = () => {
               </h3>
               
               <p className="text-gray-400 leading-relaxed text-sm">
-                Feel free to reach out for machine learning research assistance, software queries, or general portfolio review. I am actively looking for internship roles and open-source contributions.
+                Feel free to reach out for machine learning opportunities, full-stack ML application development, or general collaboration. I am actively seeking internship roles in AI/ML engineering and data analytics.
               </p>
 
               <div className="space-y-4">
@@ -166,15 +166,15 @@ const Contact = () => {
               </div>
               <div className="flex justify-between">
                 <span>LATITUDE VECTOR:</span>
-                <span className="text-white">28.6139° N</span>
+                <span className="text-white">28.5355° N</span>
               </div>
               <div className="flex justify-between">
                 <span>LONGITUDE VECTOR:</span>
-                <span className="text-white">77.2090° E</span>
+                <span className="text-white">77.3910° E</span>
               </div>
               <div className="flex justify-between">
-                <span>REGION CORE:</span>
-                <span className="text-white">Uttar Pradesh, IN</span>
+                <span>LOCATION:</span>
+                <span className="text-white">Noida, Uttar Pradesh, India</span>
               </div>
             </motion.div>
           </div>

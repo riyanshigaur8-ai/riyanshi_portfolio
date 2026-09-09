@@ -9,9 +9,10 @@ const Hero = () => {
   const [isDeleting, setIsDeleting] = useState(false);
 
   const phrases = [
-    'Aspiring AI Engineer',
-    'Full Stack Developer',
-    'Data Analytics Enthusiast'
+    'Building Full-Stack ML Apps with Python & Flask',
+    'Trained ML Models on 48,000+ Listings',
+    'Interactive Plotly & Tableau Dashboards',
+    'Scikit-learn & Predictive Modeling'
   ];
 
   // Typing Effect Logic
@@ -256,7 +257,7 @@ const Hero = () => {
             variants={itemVariants}
             className="text-xl sm:text-2xl font-semibold text-gray-300 mb-4 max-w-3xl"
           >
-            B.Tech Student in Artificial Intelligence & Machine Learning
+            AI/ML Student · Building Full-Stack ML Apps with Python, Flask & Scikit-learn
           </motion.h2>
 
           {/* Typewriter Subheading */}
@@ -276,7 +277,7 @@ const Hero = () => {
             variants={itemVariants}
             className="max-w-2xl text-base sm:text-lg text-gray-400 mb-10 leading-relaxed"
           >
-            Passionate about building production-ready, intelligent systems that bridge the gap between robust machine learning models and premium web applications.
+            I don't just study AI — I build with it. Designing and shipping end-to-end full-stack ML web applications: data pipelines, trained models, Flask backends, interactive dashboards, and persistent user flows.
           </motion.p>
 
           {/* CTA Buttons */}
@@ -295,13 +296,13 @@ const Hero = () => {
             </a>
 
             <a
-              href="/resume.pdf"
-              download="Riyanshi_Gaur_Resume.pdf"
-              id="hero-cta-resume"
+              href="#experience"
+              onClick={(e) => handleScrollTo(e, '#experience')}
+              id="hero-cta-experience"
               className="flex items-center justify-center space-x-2 border border-purple-500/40 hover:border-purple-400 bg-purple-950/15 hover:bg-purple-900/20 text-purple-300 hover:text-white font-semibold px-8 py-3.5 rounded-lg transition-all duration-300 transform hover:-translate-y-0.5"
             >
-              <FaDownload className="text-sm" />
-              <span>Download Resume</span>
+              <FaBrain className="text-sm" />
+              <span>Experience & Work</span>
             </a>
 
             <a
@@ -322,20 +323,20 @@ const Hero = () => {
           >
             <div className="glassmorphism-card p-5 rounded-xl flex flex-col items-center justify-center text-center">
               <FaBrain className="text-2xl text-purple-400 mb-2" />
-              <span className="font-mono text-xl sm:text-2xl font-bold text-white">AI / ML</span>
-              <span className="text-xs text-gray-400 font-mono">Specialization Core</span>
+              <span className="font-mono text-xl sm:text-2xl font-bold text-white">48,000+</span>
+              <span className="text-xs text-gray-400 font-mono">Listings Dataset Modeled</span>
             </div>
             
             <div className="glassmorphism-card p-5 rounded-xl flex flex-col items-center justify-center text-center">
               <FaMicrochip className="text-2xl text-cyan-400 mb-2" />
-              <span className="font-mono text-xl sm:text-2xl font-bold text-white">Full Stack</span>
-              <span className="text-xs text-gray-400 font-mono">Application Focus</span>
+              <span className="font-mono text-xl sm:text-2xl font-bold text-white">10+ Routes</span>
+              <span className="text-xs text-gray-400 font-mono">Flask + Auth & SQLite</span>
             </div>
 
             <div className="glassmorphism-card p-5 rounded-xl flex flex-col items-center justify-center text-center col-span-2 md:col-span-1">
               <FaDatabase className="text-2xl text-pink-400 mb-2" />
-              <span className="font-mono text-xl sm:text-2xl font-bold text-white">Data Analytics</span>
-              <span className="text-xs text-gray-400 font-mono">Insight Exploration</span>
+              <span className="font-mono text-xl sm:text-2xl font-bold text-white">Interactive</span>
+              <span className="text-xs text-gray-400 font-mono">Plotly & Tableau BI</span>
             </div>
           </motion.div>
         </motion.div>

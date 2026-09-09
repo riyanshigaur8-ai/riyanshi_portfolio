@@ -7,30 +7,37 @@ const About = () => {
 
   const terminalData = {
     name: 'Riyanshi Gaur',
-    role: 'B.Tech Student in Artificial Intelligence & Machine Learning',
-    passions: [
-      'Artificial Intelligence',
-      'Machine Learning & Deep Learning',
-      'Data Analytics',
-      'Full Stack Development'
+    headline: 'AI/ML Student · Building Full-Stack ML Apps with Python, Flask & Scikit-learn',
+    location: 'Noida, Uttar Pradesh, India',
+    education: 'B.Tech in AIML, Galgotias College of Eng. & Tech (2025-2028)',
+    stack: [
+      'Python',
+      'Scikit-learn',
+      'Flask',
+      'Plotly',
+      'SQLite',
+      'Pandas',
+      'Bootstrap',
+      'Git'
     ],
-    status: 'Seeking software or data engineering internships',
-    philosophy: 'Integrating high-performance models into production systems.'
+    philosophy: "I don't just study AI — I build with it.",
+    currently: "Improving model accuracy on Airbnb platform (targeting R² 0.60+) via Random Forest + log-transform",
+    status: 'Open to ML Engineering & Data Analytics internships'
   };
 
   const timelineEvents = [
     {
       year: '2022 - 2025',
       title: 'Diploma in Computer Science & Engineering',
-      institution: 'Polytechnic Institution',
-      description: 'Acquired core foundations in software development, data structures, database design, and systems engineering.',
+      institution: 'M.G. Polytechnic',
+      description: 'Built foundational excellence in core programming, data structures, relational database architecture, and computer systems.',
       icon: <FaCode className="text-cyan-400" />
     },
     {
       year: '2025 - 2028',
       title: 'B.Tech in Artificial Intelligence & Machine Learning',
-      institution: 'Galgotias College of Engineering & Technology',
-      description: 'Currently pursuing. Diving deep into statistical learning, neural networks, analytics dashboards, and large language model structures.',
+      institution: 'Galgotias College of Engineering and Technology',
+      description: 'Diving deep into predictive modeling, Scikit-learn pipelines, neural architectures, data analytics dashboards, and end-to-end full-stack AI applications.',
       icon: <FaBrain className="text-purple-400" />
     }
   ];
@@ -71,18 +78,28 @@ const About = () => {
             >
               <h3 className="text-2xl font-bold text-white flex items-center space-x-2">
                 <FaMagic className="text-cyan-400 animate-spin" style={{ animationDuration: '4s' }} />
-                <span>Passionate AI/ML & Web Engineer</span>
+                <span>I don't just study AI — I build with it.</span>
               </h3>
               
               <p className="text-gray-300 leading-relaxed font-sans text-lg">
-                I am specialized in building intelligent solutions. With academic training in 
-                <span className="text-cyan-400 font-semibold font-mono"> AIML</span> and hands-on 
-                experience in full-stack architecture, I thrive on engineering pipelines that translate high-complexity models into elegant, accessible user interfaces.
+                As a second-year <span className="text-cyan-400 font-semibold font-mono">AI/ML</span> student at Galgotias College of Engineering and Technology, I have independently designed and shipped a full-stack ML web application end-to-end: data pipeline, trained model, Flask backend, interactive dashboard, and authenticated multi-user frontend — all on a real-world dataset of 48,000+ NYC listings.
               </p>
               
-              <p className="text-gray-400 leading-relaxed font-sans">
-                My curiosity ranges from training deep learning architectures to implementing role-based access management, constructing database migrations, and visualizing complex business insights.
-              </p>
+              <div className="space-y-2 text-sm text-gray-300 font-mono bg-slate-900/50 p-4 rounded-xl border border-gray-800">
+                <p className="text-cyan-400 font-bold uppercase text-xs tracking-wider">// What I build:</p>
+                <p className="flex items-center gap-2">
+                  <span className="text-purple-400">→</span>
+                  <span><strong>ML models</strong> that go beyond notebooks into deployed, usable products</span>
+                </p>
+                <p className="flex items-center gap-2">
+                  <span className="text-cyan-400">→</span>
+                  <span><strong>Interactive dashboards</strong> (Plotly & Tableau) turning raw data into decisions</span>
+                </p>
+                <p className="flex items-center gap-2">
+                  <span className="text-pink-400">→</span>
+                  <span><strong>Full-stack Flask applications</strong> with real user flows, auth, and persistence</span>
+                </p>
+              </div>
             </motion.div>
 
             {/* Timeline */}
@@ -182,20 +199,20 @@ const About = () => {
                     </p>
                     <div className="grid grid-cols-1 gap-2 pt-2 text-xs sm:text-sm">
                       <div className="p-2.5 bg-gray-900/80 rounded border border-gray-800 flex items-center justify-between">
-                        <span className="text-purple-300 font-bold">1. AI & Deep Learning</span>
-                        <span className="text-xs text-gray-500">TensorFlow, PyTorch, Neural Nets</span>
+                        <span className="text-purple-300 font-bold">1. Full-Stack ML Apps</span>
+                        <span className="text-xs text-gray-500">Flask, Scikit-learn, SQLite, Auth</span>
                       </div>
                       <div className="p-2.5 bg-gray-900/80 rounded border border-gray-800 flex items-center justify-between">
                         <span className="text-cyan-300 font-bold">2. Predictive Modeling</span>
-                        <span className="text-xs text-gray-500">Scikit-learn, Regression, Trees</span>
+                        <span className="text-xs text-gray-500">Scikit-learn, Random Forest, Regression</span>
                       </div>
                       <div className="p-2.5 bg-gray-900/80 rounded border border-gray-800 flex items-center justify-between">
-                        <span className="text-pink-300 font-bold">3. Data Analytics</span>
-                        <span className="text-xs text-gray-500">Tableau, Pandas, SQL</span>
+                        <span className="text-pink-300 font-bold">3. Interactive BI & Dashboards</span>
+                        <span className="text-xs text-gray-500">Plotly, Tableau, Scatter Maps</span>
                       </div>
                       <div className="p-2.5 bg-gray-900/80 rounded border border-gray-800 flex items-center justify-between">
-                        <span className="text-green-300 font-bold">4. Full Stack Systems</span>
-                        <span className="text-xs text-gray-500">React.js, Flask, FastAPI, Spring Boot</span>
+                        <span className="text-green-300 font-bold">4. Data Analytics & Pipelines</span>
+                        <span className="text-xs text-gray-500">Pandas, EDA, Bootstrap, Git</span>
                       </div>
                     </div>
                   </div>

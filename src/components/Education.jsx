@@ -25,8 +25,8 @@ const Education = () => {
       details: 'Deepening concepts in artificial intelligence, neural architectures, deep learning models, advanced stats, and high-performance computing systems.',
       bullets: [
         'Exploring machine learning algorithms, Scikit-learn modeling, and feature engineering.',
-        'Building dynamic web interfaces connected to FastAPI, Flask, and SQL backends.',
-        'Actively participating in engineering hackathons and research projects.'
+        'Building dynamic web interfaces connected to Flask backends, Plotly dashboards, and SQLite databases.',
+        'Actively participating in engineering hackathons and applied ML projects.'
       ],
       icon: <FaGraduationCap className="text-purple-400" />
     }

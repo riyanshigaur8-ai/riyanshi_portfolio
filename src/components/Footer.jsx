@@ -19,13 +19,13 @@ const Footer = () => {
           <div className="flex items-center space-x-2">
             <FaMicrochip className="h-5 w-5 text-cyan-400" />
             <span className="font-mono text-base font-bold tracking-wider text-white">
-              RG // B.TECH AIML
+              RG // FULL-STACK ML & AI
             </span>
           </div>
 
           {/* Links */}
           <div className="flex flex-wrap justify-center gap-6 text-sm font-mono text-gray-400">
-            {['Home', 'About', 'Skills', 'Projects', 'Education', 'Contact'].map((item) => (
+            {['Home', 'About', 'Experience', 'Skills', 'Projects', 'Education', 'Contact'].map((item) => (
               <a
                 key={item}
                 href={`#${item.toLowerCase()}`}
